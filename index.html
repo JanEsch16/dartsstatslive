@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz &amp; Impressum — Darts Stats Live</title>
+<meta name="description" content="Datenschutzerklärung und Impressum der Android-App Darts Stats Live.">
+<style>
+:root {
+  --bg: #F4F4F7;
+  --card: #FFFFFF;
+  --ink: #14141A;
+  --ink2: #3A3A48;
+  --ink3: #6E6E80;
+  --line: #DCDCE5;
+  --accent: #D97C34;
+  --accent2: #1E9E92;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0F0F12;
+    --card: #1C1C22;
+    --ink: #F0F0F5;
+    --ink2: #CFCFE0;
+    --ink3: #8A8A9A;
+    --line: #2E2E38;
+    --accent: #F4A261;
+    --accent2: #2EC4B6;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  margin: 0;
+  font: 16px/1.68 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  padding: 48px 20px 80px;
+}
+main { max-width: 68ch; margin: 0 auto; }
+.accent-bar {
+  width: 64px;
+  height: 5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  margin: 0 0 22px;
+}
+h1 { font-size: 32px; line-height: 1.18; letter-spacing: -0.025em; margin: 0 0 8px; }
+.sub { color: var(--ink3); margin: 0 0 18px; font-size: 15px; }
+.quick-nav {
+  display: flex;
+  gap: 16px;
+  margin: 0 0 34px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.quick-nav a { color: var(--ink3); text-decoration: none; }
+.quick-nav a:hover { color: var(--accent); text-decoration: underline; }
+h2 { font-size: 19px; letter-spacing: -0.015em; margin: 38px 0 10px; }
+p, li { color: var(--ink2); }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+strong { color: var(--ink); }
+.box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin: 22px 0;
+}
+code {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.impressum {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.impressum h2 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink3);
+  margin: 0 0 10px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.impressum p, .impressum address {
+  color: var(--ink3);
+  font-size: 14px;
+  line-height: 1.65;
+  font-style: normal;
+  margin: 0 0 10px;
+}
+.impressum a { color: var(--ink3); text-decoration: underline; }
+footer { margin-top: 28px; color: var(--ink3); font-size: 13px; }
+</style>
+</head>
+<body>
+
+<main>
+  <div class="accent-bar"></div>
+  <h1>Datenschutz &amp; Impressum</h1>
+  <p class="sub">Android-App „Darts Stats Live“ · Stand: 29. Dezember 2026</p>
+  <nav class="quick-nav" aria-label="Abschnitte">
+    <a href="#datenschutz">Datenschutzerklärung</a>
+    <a href="#impressum">Impressum</a>
+  </nav>
+
+  <section id="datenschutz">
+    <h2>Die kurze Fassung</h2>
+    <div class="box">
+      <p style="margin:0"><strong>Darts Stats Live erhebt keine personenbezogenen Nutzerprofile,
+      zeigt keine Werbung und benötigt kein Konto.</strong> Alle persönlichen Einstellungen — wie
+      Favoriten, Spiel-Erinnerungen und Darstellung — bleiben ausschließlich lokal auf deinem Gerät.
+      Die Internetverbindung dient ausschließlich dem Abruf öffentlicher Darts-Ergebnisse, Spielpläne,
+      Ranglisten und Statistiken.</p>
+    </div>
+
+    <h2>Verantwortlich im Sinne der DSGVO</h2>
+    <p>Verantwortlicher für die Datenverarbeitung ist die im <a href="#impressum">Impressum</a> am
+    Ende dieser Seite genannte Person unter der dort angegebenen Anschrift.</p>
+
+    <h2>Welche Daten lokal auf deinem Gerät gespeichert werden</h2>
+    <p>Alle von dir in der App getroffenen Einstellungen werden ausschließlich im privaten
+    Speicherbereich der App auf deinem Android-Gerät gespeichert (<code>AsyncStorage</code> sowie
+    Android <code>SharedPreferences</code> für die optionalen Startbildschirm-Widgets):</p>
+    <ul>
+      <li>Deine markierten Lieblingsspieler (Favoriten)</li>
+      <li>Einzelne per Glocke abonnierte Spiele</li>
+      <li>Deine Benachrichtigungs-Einstellungen (Vorlaufzeit, Ergebnis-Meldung, Spoiler-Schutz)</li>
+      <li>Dein gewählter Darstellungsmodus (Dunkel, Hell oder System)</li>
+      <li>Zwischengespeicherte öffentliche Spieldaten für die schnelle Anzeige in der App und den Widgets</li>
+    </ul>
+    <p>Diese lokalen Daten werden nicht an den Anbieter oder an Dritte übertragen. Andere Apps haben
+    auf diesen Speicherbereich keinen Zugriff.</p>
+
+    <h2>Favoriten-Backup (JSON-Export &amp; -Import)</h2>
+    <p>In den Einstellungen kannst du deine Favoriten optional als JSON-Datei sichern oder wieder
+    importieren. Dabei öffnet Android den systemeigenen Dateiauswahldialog (Storage Access Framework).
+    Die App greift ausschließlich auf die von dir ausdrücklich gewählte Datei zu, benötigt keine
+    allgemeinen Speicherberechtigungen und überträgt keine Backup-Daten an externe Server.</p>
+
+    <h2>Abruf öffentlicher Darts-Daten (Serververbindung)</h2>
+    <p>Um Live-Scores, Spielpläne, Turniere, Ranglisten und Spielerstatistiken anzuzeigen, sendet die
+    App verschlüsselte HTTPS-Anfragen an unseren Daten-Server. Dabei wird — wie bei jedem Aufruf im
+    Internet technisch unvermeidbar — kurzzeitig die IP-Adresse deines Geräts an den Server
+    übermittelt, um die Antwort zustellen zu können.</p>
+    <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der angeforderten App-Funktion).
+    Es werden keine Nutzerkonten, keine Geräte-IDs, keine Favoritenlisten und keine Nutzungsprofile
+    übermittelt oder ausgewertet. Technische Server-Zugriffsdaten werden nicht zur Identifikation
+    einzelner Personen verwendet.</p>
+
+    <h2>Benachrichtigungen &amp; Hintergrund-Aktualisierung</h2>
+    <p>Erinnerungen vor Spielbeginn, beim Live-Start oder bei Spielende sind standardmäßig deaktiviert.
+    Erst wenn du sie bewusst einschaltest, plant die App lokale Benachrichtigungen direkt auf deinem
+    Gerät. Im Hintergrund prüft die App dazu periodisch den aktuellen Spielstand über die oben
+    genannte API und gleicht ihn ausschließlich lokal mit deinen Favoriten ab. Es werden keine
+    Push-Token an Dritte gesendet und keine Favoriten auf Servern gespeichert.</p>
+
+    <h2>Berechtigungen</h2>
+    <p>Darts Stats Live greift nicht auf Standort, Kontakte, Kamera, Mikrofon, SMS, Telefonstatus
+    oder deinen allgemeinen Gerätespeicher zu. Die App nutzt für ihre Funktionen ausschließlich
+    folgende Berechtigungen:</p>
+    <ul>
+      <li><code>android.permission.INTERNET</code> — Abruf der öffentlichen Live-Scores, Ranglisten
+      und Statistiken per HTTPS.</li>
+      <li><code>android.permission.POST_NOTIFICATIONS</code> — optional, wird erst beim Einschalten
+      von Spiel-Erinnerungen abgefragt und lässt sich jederzeit in den Android-Einstellungen
+      widerrufen.</li>
+      <li><code>android.permission.SCHEDULE_EXACT_ALARM</code> — optional unter Android 12+, damit
+      geplante Erinnerungen vor Spielbeginn (z. B. 15 Minuten vorher) zeitgenau erscheinen. Die App
+      funktioniert auch ohne diese Freigabe.</li>
+      <li><code>android.permission.VIBRATE</code> — haptisches Signal bei lokalen Erinnerungen.</li>
+    </ul>
+
+    <h2>Keine Analyse, kein Tracking, keine Werbung</h2>
+    <p>Die App enthält keine Werbenetzwerke, keine Werbe-ID, keine Analyse- oder Tracking-SDKs und
+    keine automatisierte Entscheidungsfindung oder Profilbildung.</p>
+
+    <h2>Externe Links</h2>
+    <p>In Spielerprofilen kannst du optional auf einen Walk-On-Song tippen; in den Einstellungen
+    findest du zudem Links zu Kontakt (E-Mail) und diesem Impressum. Erst durch deinen aktiven Tipp
+    öffnet Android die jeweilige externe App (z. B. Browser, Spotify oder dein E-Mail-Programm). Ab
+    diesem Moment gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
+
+    <h2>Kontaktaufnahme</h2>
+    <p>Wenn du per E-Mail Kontakt aufnimmst, werden deine Angaben ausschließlich zur Bearbeitung
+    deiner Anfrage verarbeitet (Art. 6 Abs. 1 lit. f DSGVO) und gelöscht, sobald sie für diesen
+    Zweck nicht mehr erforderlich sind.</p>
+
+    <h2>Löschung &amp; deine Rechte</h2>
+    <p>Du kannst sämtliche lokal gespeicherten Favoriten, Erinnerungen und Einstellungen jederzeit
+    direkt in der App unter <em>Einstellungen → App zurücksetzen</em> löschen — ebenso über die
+    Android-App-Einstellungen oder durch Deinstallation der App. Da beim Anbieter keine
+    personenbezogenen Nutzerprofile gespeichert werden, bestehen darüber hinaus keine Kontodaten.</p>
+    <p>Dir stehen nach der DSGVO die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der
+    Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Beschwerderecht bei einer
+    Datenschutz-Aufsichtsbehörde zu.</p>
+
+    <h2>Kinder</h2>
+    <p>Darts Stats Live richtet sich nicht speziell an Kinder unter 13 Jahren und erhebt wissentlich
+    keine personenbezogenen Daten von Kindern.</p>
+
+    <h2>Änderungen dieser Erklärung</h2>
+    <p>Bei wesentlichen Änderungen der App-Funktionen wird diese Datenschutzerklärung entsprechend
+    aktualisiert und oben mit neuem Stand versehen.</p>
+  </section>
+
+  <section class="impressum" id="impressum">
+    <h2>Impressum</h2>
+    <p>Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</p>
+    <address>
+      Jan-F. Eschenfelder<br>
+      Im Hausfeld 7<br>
+      40764 Langenfeld<br>
+      Deutschland<br>
+      E-Mail: <a href="mailto:dartsstatslive.app@gmail.com">dartsstatslive.app@gmail.com</a>
+    </address>
+    <p>Darts Stats Live ist ein privates, nicht-kommerzielles Einzelprojekt. Es besteht keine
+    Eintragung im Handelsregister, keine Umsatzsteuer-Identifikationsnummer und keine
+    berufsrechtliche Aufsicht.</p>
+    <p>Unabhängiges Fan-Projekt ohne offizielle Verbindung zur Professional Darts Corporation (PDC).</p>
+  </section>
+
+  <footer>Diese Seite gilt für die Android-App „Darts Stats Live“ (<code>com.darts_live</code>).</footer>
+</main>
+
+</body>
+</html>
